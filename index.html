@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar with Santa Claus — Sample</title>
+<style>body{margin:0;background:#14264d;font-family:system-ui,sans-serif;text-align:center;color:#fff}
+h1{font-size:20px;margin:14px}img{max-width:min(96vw,720px);max-height:82vh;border-radius:10px;box-shadow:0 8px 30px #0008}
+button{font-size:18px;padding:10px 22px;margin:12px 6px;border:0;border-radius:999px;background:#ffd11a;cursor:pointer}
+#n{opacity:.85}</style></head><body>
+<h1>Grammar with Santa Claus — free sample <span id="n"></span></h1>
+<img id="p" alt="Sample page"><br>
+<button onclick="go(-1)">&#8592; Back</button><button onclick="go(1)">Next &#8594;</button>
+<script>let i=1;const N=12;function show(){document.getElementById('p').src='page-'+String(i).padStart(2,'0')+'.jpg';
+document.getElementById('n').textContent='('+i+' of '+N+')';}
+function go(d){i=Math.min(N,Math.max(1,i+d));show();}show();
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});</script>
+</body></html>
